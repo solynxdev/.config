@@ -13,4 +13,6 @@ end
 if status is-interactive
     alias clear='printf "\033c"'
     alias fg="fish_greeting"
+    alias quit=exit
+    alias q=exit
 end

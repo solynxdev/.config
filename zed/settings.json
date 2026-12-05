@@ -41,6 +41,7 @@
   },
   "file_scan_exclusions": [],
   "base_keymap": "VSCode",
+  "vim_mode": true,
   "icon_theme": {
     "mode": "dark",
     "light": "Zed (Default)",

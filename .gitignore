@@ -70,6 +70,7 @@
 !/yazi/yazi.toml
 !/zed/
 !/zed/settings.json
+!/zed/keymap.json
 !/zed/themes/
 !/zed/themes/everforest-black.json
 !/zed/themes/mocha-mint.json
