@@ -1,0 +1,26 @@
+[
+  {
+    "context": "((Editor && mode == full && vim_mode == normal) || EmptyPane) && !menu",
+    "bindings": {
+      "space e": "terminal_panel::ToggleFocus",
+      "space w": "project_panel::ToggleFocus",
+      "space p": "file_finder::Toggle",
+      "space g": "pane::DeploySearch"
+    }
+  },
+  {
+    "context": "Editor && mode == full && vim_mode == normal && !menu",
+    "bindings": {
+      "space q": "pane::CloseActiveItem",
+      "space s": "workspace::Save",
+      "space f": "buffer_search::Deploy"
+    }
+  },
+  {
+    "context": "ProjectPanel && not_editing",
+    "bindings": {
+      "space p": "file_finder::Toggle",
+      "a": "project_panel::NewFile"
+    }
+  }
+]
