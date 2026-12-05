@@ -1,0 +1,160 @@
+{
+  "accentOverride": "",
+  "appTheme": {
+    "applySpicetify": false,
+    "apps": {
+      "btop": {
+        "enabled": true
+      },
+      "cava": {
+        "enabled": true
+      },
+      "fastfetch": {
+        "enabled": true
+      },
+      "firefox": {
+        "enabled": true
+      },
+      "fish": {
+        "enabled": true
+      },
+      "ghostty": {
+        "enabled": true
+      },
+      "gtk": {
+        "enabled": true
+      },
+      "hyprland": {
+        "enabled": true
+      },
+      "kitty": {
+        "blur": true,
+        "enabled": true,
+        "opacity": 0.8500000000000001
+      },
+      "micro": {
+        "enabled": true
+      },
+      "nvim": {
+        "enabled": true
+      },
+      "obsidian": {
+        "enabled": true,
+        "vault": "~/Documents/Obsidian/Memory"
+      },
+      "spicetify": {
+        "enabled": true
+      },
+      "vesktop": {
+        "enabled": true
+      },
+      "yazi": {
+        "accent": "accent",
+        "background": "terminal",
+        "border": "line",
+        "borderSymbol": "│",
+        "enabled": true,
+        "foreground": "text",
+        "selection": "accent"
+      },
+      "zed": {
+        "enabled": true,
+        "opacity": 0.8500000000000001
+      },
+      "zen": {
+        "enabled": true
+      }
+    },
+    "backup": false,
+    "enabled": true,
+    "opacity": 0.85,
+    "opacityGui": 0.85,
+    "reload": true
+  },
+  "barFloating": false,
+  "barHeight": 36,
+  "barMargin": 8,
+  "barPosition": "top",
+  "barReserve": true,
+  "canvasLayouts": "{\"lock\":{\"weather\":{\"x\":0.057057057057057034,\"y\":0.3683683683683684,\"visible\":true},\"calendar\":{\"x\":-0.7477477477477479,\"y\":0.4911578244911578,\"visible\":true},\"notifications\":{\"x\":-0.3423423423423424,\"y\":0.10143476810143473,\"visible\":false},\"resources\":{\"x\":0.057057057057057034,\"y\":-0.10410410410410409,\"visible\":true}},\"desktop\":{\"clockWidget\":{\"visible\":false},\"dateWidget\":{\"visible\":false},\"calendar\":{\"visible\":false},\"clockWidget:mwxsd3ro-ibhq22\":{\"visible\":true,\"x\":-0.02460937500000003,\"y\":0.24375,\"scaleX\":1.65,\"scaleY\":1.65,\"style\":\"original\"},\"calendar:mwxsdo5p-mftlra\":{\"visible\":true,\"x\":-0.7481250000000002,\"y\":0.4962499999999999,\"style\":\"original\"},\"resources:mwxseeo9-n758y0\":{\"visible\":true,\"x\":0.08437500000000012,\"y\":-0.10500000000000019,\"scaleX\":1.65,\"scaleY\":1.65,\"style\":\"original\"}},\"outputs\":{\"HDMI-A-1\":{\"desktop\":{\"clockWidget\":{\"visible\":false},\"dateWidget\":{\"visible\":false},\"calendar\":{\"visible\":false},\"clockWidget:mwza9f5w-lzeyf9\":{\"visible\":true,\"x\":-0.05999999999999999,\"y\":0.5281481481481481,\"style\":\"lumen\",\"scaleX\":1.65,\"scaleY\":1.65,\"fillWidth\":false,\"fillHeight\":false},\"resources:mwza9vep-ciqgqy\":{\"visible\":true,\"x\":0.04208333333333331,\"y\":-0.8214814814814814,\"style\":\"default\",\"scaleX\":0.55,\"scaleY\":1.65,\"fillWidth\":false,\"fillHeight\":false},\"cpu:mwza9xij-d7wf00\":{\"visible\":true,\"x\":0.22583333333333327,\"y\":-0.09037037037037036,\"style\":\"default\",\"scaleX\":0.55,\"scaleY\":1.65,\"fillWidth\":false,\"fillHeight\":false},\"temp:mwza9zwv-av4tal\":{\"visible\":true,\"x\":0.22583333333333327,\"y\":-0.3814814814814815,\"style\":\"default\",\"scaleX\":0.55,\"scaleY\":0.6363636363636364,\"fillWidth\":false,\"fillHeight\":false},\"gpu:mwzdulp1-bgw88g\":{\"visible\":true,\"x\":0.07208333333333337,\"y\":0.06449074074074075,\"style\":\"default\",\"scaleX\":0.55,\"scaleY\":0.6363636363636364,\"fillWidth\":false,\"fillHeight\":false}},\"island\":{\"panelDashboard\":{\"visible\":false},\"panelSession\":{\"visible\":false},\"panelTrack\":{\"visible\":false},\"@surface\":{\"order\":[\"panelClock\",\"panelNotifications\"]},\"panelBattery\":{\"visible\":false},\"panelNotifications\":{\"visible\":false}},\"dashboard\":{\"visualizer:mwxyb8z5-w9izda\":{\"visible\":true,\"x\":0.09,\"y\":-0.43556451612903224,\"scaleX\":1.05,\"scaleY\":1.129032258064516,\"style\":\"bars\",\"layer\":-1}},\"lock\":{\"calendar\":{\"x\":-0.7477477477477479,\"y\":0.4911578244911578,\"visible\":true},\"notifications\":{\"x\":-0.3423423423423424,\"y\":0.10143476810143473,\"visible\":false},\"resources\":{\"x\":0.08677706544631887,\"y\":-0.10734608769843668,\"visible\":true,\"scaleX\":1.65,\"scaleY\":1.65,\"style\":\"circle\"}},\"expanded\":{\"panelBattery\":{\"visible\":false},\"panelBluetooth\":{\"visible\":true},\"@surface\":{\"order\":[\"panelClock\",\"panelTrack\",\"panelVolume\",\"panelNetwork\",\"panelBluetooth\",\"panelNotifications\",\"panelSession\"],\"scaleX\":1,\"scaleY\":0.65},\"panelSession\":{\"visible\":true}}},\"DP-3\":{\"desktop\":{\"clockWidget\":{\"visible\":false},\"dateWidget\":{\"visible\":false},\"calendar\":{\"visible\":false},\"weather:mwzfsarz-5672yv\":{\"visible\":true,\"x\":0.03166666666666664,\"y\":-0.11648148148148149,\"scaleX\":1.156172839506173,\"scaleY\":1.4464285714285714,\"fillWidth\":false,\"fillHeight\":false,\"style\":\"compact\"},\"calendar:mwzfsqnm-83pn93\":{\"visible\":true,\"x\":0.03166666666666664,\"y\":0.4896296296296296},\"mediaWidget:mwzft6vp-6pat4r\":{\"visible\":true,\"x\":-0.049583333333333326,\"y\":0.11925925925925922,\"style\":\"full\"},\"mediaWidget:mwzftgvt-oijcpu\":{\"visible\":true,\"x\":0.21083333333333334,\"y\":0.11925925925925922,\"style\":\"simpleLyrics\",\"scaleX\":0.8172043010752688,\"scaleY\":1,\"fillWidth\":false,\"fillHeight\":false}},\"island\":{\"panelDashboard\":{\"visible\":false},\"panelSession\":{\"visible\":false}},\"expanded\":{\"panelBattery\":{\"visible\":false},\"panelBluetooth\":{\"visible\":true},\"@surface\":{\"order\":[\"panelClock\",\"panelTrack\",\"panelVolume\",\"panelNetwork\",\"panelBluetooth\",\"panelNotifications\",\"panelSession\"],\"scaleY\":0.6764705882352942},\"panelSession\":{\"visible\":true}},\"lock\":{\"calendar\":{\"x\":-0.7477477477477479,\"y\":0.4911578244911578,\"visible\":true},\"notifications\":{\"x\":-0.3423423423423424,\"y\":0.10143476810143473,\"visible\":false},\"resources\":{\"x\":0.057057057057057034,\"y\":-0.10410410410410409,\"visible\":true}}}},\"sharedSurfaces\":{\"dashboard\":{\"visualizer:mwxyb8z5-w9izda\":{\"visible\":true,\"x\":0.09,\"y\":-0.43556451612903224,\"scaleX\":1.05,\"scaleY\":1.129032258064516,\"style\":\"bars\",\"layer\":-1}},\"island\":{\"panelDashboard\":{\"visible\":false},\"panelSession\":{\"visible\":false},\"panelTrack\":{\"visible\":false},\"@surface\":{\"order\":[\"panelClock\",\"panelNotifications\"],\"scaleX\":0.6524390243902439},\"panelBattery\":{\"visible\":false},\"panelNotifications\":{\"visible\":false}},\"expanded\":{\"panelBattery\":{\"visible\":false},\"panelBluetooth\":{\"visible\":true},\"@surface\":{\"order\":[\"panelClock\",\"panelTrack\",\"panelVolume\",\"panelNetwork\",\"panelBluetooth\",\"panelNotifications\",\"panelSession\"],\"scaleX\":1,\"scaleY\":0.65},\"panelSession\":{\"visible\":true}}},\"spanning\":{\"visualizer:mwz3i373-2q8b0v\":{\"visible\":true,\"x\":-0.26,\"y\":0.04472222222222218,\"scaleX\":4.923076923076923,\"scaleY\":1.961290322580645,\"fillWidth\":true,\"fillHeight\":false,\"angle\":0,\"layer\":-1,\"style\":\"bars\"}}}",
+  "clock24Hour": false,
+  "clockShowSeconds": false,
+  "desktopSpanWidgets": true,
+  "dnd": true,
+  "fontFamily": "",
+  "integrateHyprland": true,
+  "keybinds": "{}",
+  "lastSettingsTab": "launcher",
+  "launcherPreview": true,
+  "launcherStyle": "grid",
+  "launcherTerminal": "kitty",
+  "launcherWidth": 700,
+  "lockAlign": "center",
+  "lockBackground": "wallpaper",
+  "lockBlur": 80,
+  "lockDim": 0,
+  "lockMinimal": true,
+  "lockShowAvatar": true,
+  "lockShowMedia": true,
+  "lockShowPower": true,
+  "lockShowSeconds": false,
+  "lockWallpaper": "",
+  "lowPriorityBanners": true,
+  "matugenMode": "dark",
+  "mediaBanners": true,
+  "notificationBanners": true,
+  "notificationSeconds": 5,
+  "radius": 16,
+  "radiusCard": 14,
+  "radiusMenu": 28,
+  "radiusPanel": 32,
+  "reduceMotion": false,
+  "screenCornerRadius": 24,
+  "shareSurfaceLayouts": true,
+  "showBattery": true,
+  "showBatteryPercent": true,
+  "showClock": true,
+  "showMedia": true,
+  "showNetwork": true,
+  "showNotifications": true,
+  "showPower": true,
+  "showScreenCorners": true,
+  "showVolume": true,
+  "showWorkspaces": true,
+  "slideshowMinutes": 0,
+  "systemPopups": true,
+  "temperatureUnit": "fahrenheit",
+  "theme": "christmas",
+  "wallpaper": "~/Pictures/Wallpapers/Christmas/wallhaven-zxemjj.jpg",
+  "wallpaperDir": "~/Pictures/Wallpapers/",
+  "wallpaperMotion": "loop",
+  "wallpaperPlayFullscreen": false,
+  "wallpaperReducedMotion": false,
+  "wallpaperTransition": "random",
+  "wallpaperTransitions": [
+    "wipe",
+    "circle",
+    "swipe",
+    "paint",
+    "wave",
+    "blinds",
+    "clock",
+    "hex",
+    "ink",
+    "pixels",
+    "checkerboard",
+    "diamond"
+  ],
+  "blurDesktopWidgets": true,
+  "blurSurfaces": true,
+  "liveWidgetPalette": true,
+  "seasonalThemes": true,
+  "snowParticles": true,
+  "snowInteractions": true,
+  "snowSpawnRate": 5500,
+  "snowSpawnRange": null,
+  "snowSizeRange": [
+    3,
+    4
+  ]
+}

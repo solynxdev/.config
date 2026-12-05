@@ -1,0 +1,21 @@
+# Ghostty configuration for Lunara.
+# Palette lives in lunara-colors, generated from the live Lunara shell.
+# Ghostty applies palette changes to new windows (or after a config reload).
+
+font-family = JetBrainsMono Nerd Font Mono
+font-style = ExtraBold
+font-size = 12
+
+window-padding-x = 16
+window-padding-y = 12
+window-padding-balance = false
+
+confirm-close-surface = false
+cursor-style = underline
+mouse-hide-while-typing = true
+
+# Subtle glass; Hyprland supplies the actual blur.
+background-opacity = 0.85
+background-blur = true
+
+config-file = ?lunara-colors
